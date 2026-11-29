@@ -1,5 +1,17 @@
 [
   {
+    "version": "2.1.14",
+    "releaseNotes": "<!--LANG:en-->\nRename saved conversations from the Journal menu. In Chat, Agents and Journal, the turn navigator highlights the current exchange and opens a scrollable history preview when you hover.\n<!--LANG:zh-CN-->\n可以从 Journal 的菜单重命名已保存的对话。聊天、智能体和 Journal 中的轮次导航会突出显示当前轮次，悬停时可预览并滚动浏览历史记录。\n<!--LANG:END-->"
+  },
+  {
+    "version": "2.1.13",
+    "releaseNotes": "<!--LANG:en-->\nJournal now uses the native chat transcript and offers compact link import. Use each saved conversation's menu to create agents or assistants with the usual setup dialogs, export to existing destinations, or copy the transcript.\n<!--LANG:zh-CN-->\nJournal 现采用原生聊天界面，链接导入更加紧凑。可通过已保存对话的菜单打开原生创建向导，创建智能体或助手、导出到现有目标，或复制对话记录。\n<!--LANG:END-->"
+  },
+  {
+    "version": "2.1.12",
+    "releaseNotes": "<!--LANG:en-->\nJournal imports shared conversations from ChatGPT, Gemini, and DeepSeek. Export saved conversations to Chat, Agents, or Medical Hub.\n<!--LANG:zh-CN-->\nJournal 支持导入 ChatGPT、Gemini 和 DeepSeek 的共享对话，并将已保存的对话导出到聊天、智能体或医疗中心。\n<!--LANG:END-->"
+  },
+  {
     "version": "2.1.11",
     "releaseNotes": "<!--LANG:en-->\nLattice 2.1.11 lets you right-click inside a screenshot selection to copy it to the clipboard and close the capture.\n<!--LANG:zh-CN-->\nLattice 2.1.11 支持在截图选区内点击鼠标右键，将截图复制到剪贴板并关闭截图窗口。\n<!--LANG:END-->"
   },
