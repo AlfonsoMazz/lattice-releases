@@ -1,5 +1,9 @@
 [
   {
+    "version": "2.1.17",
+    "releaseNotes": "<!--LANG:en-->\nChoose a saved prompt when setting up a Chat assistant, Agent, or Medical group. Search the library from the system prompt editor, then edit the copied text as needed.\n<!--LANG:zh-CN-->\n设置聊天助手、智能体或医疗分组时，可以直接在系统提示词编辑器中搜索提示词库并选用已保存的提示词。复制后仍可按需编辑。\n<!--LANG:END-->"
+  },
+  {
     "version": "2.1.16",
     "releaseNotes": "<!--LANG:en-->\nJournal can now import Gemini short links.\nRenaming a conversation selects its current title so you can start typing immediately.\n<!--LANG:zh-CN-->\nJournal 现已支持导入 Gemini 短链接。\n重命名对话时会自动选中原有标题，可以直接输入新名称。\n<!--LANG:END-->"
   },
