@@ -1,5 +1,9 @@
 [
   {
+    "version": "2.1.16",
+    "releaseNotes": "<!--LANG:en-->\nJournal can now import Gemini short links.\nRenaming a conversation selects its current title so you can start typing immediately.\n<!--LANG:zh-CN-->\nJournal 现已支持导入 Gemini 短链接。\n重命名对话时会自动选中原有标题，可以直接输入新名称。\n<!--LANG:END-->"
+  },
+  {
     "version": "2.1.15",
     "releaseNotes": "<!--LANG:en-->\nSee installed and latest versions in the release notes. A highlighted star in the top bar signals an update, and the notes let you download it and restart to install. About now focuses on Lattice and its GitHub releases.\n<!--LANG:zh-CN-->\n发行说明会显示已安装版本和最新版本。顶部栏的星标会在有更新时点亮，可在发行说明中下载更新并重启安装。「关于」页面现在聚焦于 Lattice 及其 GitHub 发行版。\n<!--LANG:END-->"
   },
