@@ -1,5 +1,9 @@
 [
   {
+    "version": "2.1.15",
+    "releaseNotes": "<!--LANG:en-->\nSee installed and latest versions in the release notes. A highlighted star in the top bar signals an update, and the notes let you download it and restart to install. About now focuses on Lattice and its GitHub releases.\n<!--LANG:zh-CN-->\n发行说明会显示已安装版本和最新版本。顶部栏的星标会在有更新时点亮，可在发行说明中下载更新并重启安装。「关于」页面现在聚焦于 Lattice 及其 GitHub 发行版。\n<!--LANG:END-->"
+  },
+  {
     "version": "2.1.14",
     "releaseNotes": "<!--LANG:en-->\nRename saved conversations from the Journal menu. In Chat, Agents and Journal, the turn navigator highlights the current exchange and opens a scrollable history preview when you hover.\n<!--LANG:zh-CN-->\n可以从 Journal 的菜单重命名已保存的对话。聊天、智能体和 Journal 中的轮次导航会突出显示当前轮次，悬停时可预览并滚动浏览历史记录。\n<!--LANG:END-->"
   },
