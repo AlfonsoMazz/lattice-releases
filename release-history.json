@@ -1,5 +1,9 @@
 [
   {
+    "version": "2.1.18",
+    "releaseNotes": "<!--LANG:en-->\nNew requests to OpenRouter and other providers now identify the app as Lattice. Attribution is consistent across Chat, Agents, web search and MCP.\n<!--LANG:zh-CN-->\n发送至 OpenRouter 和其他服务商的新请求现已统一标识为 Lattice，覆盖聊天、智能体、网页搜索和 MCP。\n<!--LANG:END-->"
+  },
+  {
     "version": "2.1.17",
     "releaseNotes": "<!--LANG:en-->\nChoose a saved prompt when setting up a Chat assistant, Agent, or Medical group. Search the library from the system prompt editor, then edit the copied text as needed.\n<!--LANG:zh-CN-->\n设置聊天助手、智能体或医疗分组时，可以直接在系统提示词编辑器中搜索提示词库并选用已保存的提示词。复制后仍可按需编辑。\n<!--LANG:END-->"
   },
