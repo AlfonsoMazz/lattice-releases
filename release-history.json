@@ -1,5 +1,9 @@
 [
   {
+    "version": "2.1.19",
+    "releaseNotes": "<!--LANG:en-->\nLattice 2.1.19 — OpenRouter provider priorities\n- Choose and reorder providers for each OpenRouter model, or keep automatic routing.\n- Restrict requests to your chosen providers, with optional fallback outside the list.\n- See automatic prompt-cache support and its price in the provider selector, including compatible Qwen endpoints.\n- Provider priorities also apply to Pi and DeepSeek Harness agents. Existing DeepSeek cache behavior is preserved.\n<!--LANG:zh-CN-->\nLattice 2.1.19 — OpenRouter 服务商优先级\n- 为每个 OpenRouter 模型选择服务商并调整优先顺序，也可保留自动路由。\n- 将请求限制在所选服务商范围内，并可按需允许其他服务商作为备用。\n- 在服务商选择器中查看自动提示词缓存支持情况及价格，包括兼容的 Qwen 端点。\n- 服务商优先级同样适用于 Pi 和 DeepSeek Harness 智能体，现有 DeepSeek 缓存行为保持不变。\n<!--LANG:END-->"
+  },
+  {
     "version": "2.1.18",
     "releaseNotes": "<!--LANG:en-->\nNew requests to OpenRouter and other providers now identify the app as Lattice. Attribution is consistent across Chat, Agents, web search and MCP.\n<!--LANG:zh-CN-->\n发送至 OpenRouter 和其他服务商的新请求现已统一标识为 Lattice，覆盖聊天、智能体、网页搜索和 MCP。\n<!--LANG:END-->"
   },
