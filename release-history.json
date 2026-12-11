@@ -1,7 +1,7 @@
 [
   {
     "version": "2.1.22",
-    "releaseNotes": "<!--LANG:en-->\nLattice 2.1.22 — Independent services and more reliable agents\n- Disable connections to the original Cherry Studio telemetry, accounts, cloud catalog and diagnostic upload services; keep saved chats, provider keys and local diagnostics.\n- Fix agent turns remaining active after a connection fails to start.\n- Open Lattice's own help and download pages from the application.\n<!--LANG:zh-CN-->\nLattice 2.1.22 — 独立服务与更可靠的智能体\n- 停用原 Cherry Studio 的遥测、账号、云端目录和诊断上传服务；保留已保存的对话、模型服务密钥和本地诊断。\n- 修复连接启动失败后，智能体回合仍显示为运行中的问题。\n- 应用内的帮助与下载入口改为 Lattice 自有页面。\n<!--LANG:END-->"
+    "releaseNotes": "<!--LANG:en-->\nLattice 2.1.22 — Independent services and more reliable agents\n- Disable connections to unnecessary third-party services, while preserving saved chats, provider keys and local diagnostics.\n- Fix agent turns remaining active after a connection fails to start.\n- Open Lattice's own help and download pages from the application.\n<!--LANG:zh-CN-->\nLattice 2.1.22 — 独立服务与更可靠的智能体\n- 停用不必要的第三方服务连接，保留已保存的对话、模型服务密钥和本地诊断。\n- 修复连接启动失败后，智能体回合仍显示为运行中的问题。\n- 应用内的帮助与下载入口改为 Lattice 自有页面。\n<!--LANG:END-->"
   },
   {
     "version": "2.1.21",
